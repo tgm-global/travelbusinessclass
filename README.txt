@@ -1,7 +1,7 @@
 WEBSITE PACKAGE - HOW TO USE
 ============================
 1. Open config.js (the ONLY file you need to edit for site-wide details):
-   company name, logo, phone, WhatsApp, email, address, hours, social links,
+   company name, logo, phone, email, address, hours, social links,
    affiliate link and Web3Forms access key. Changes apply to every page
    (header, fixed footer bar, footer, contact page, forms, schema).
 2. Web3Forms: get a free access key at https://web3forms.com and paste it

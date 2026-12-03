@@ -2,15 +2,12 @@
 (function () {
   "use strict";
   var C = window.SITE_CONFIG || {};
-  var STATIC_BRAND = "SkyClass Travels";
+  var STATIC_BRAND = "Business Class Travel";
 
   function q(s, r) { return (r || document).querySelectorAll(s); }
 
-  var waLink = "https://wa.me/" + (C.whatsappNumber || "") +
-    "?text=" + encodeURIComponent(C.whatsappMessage || "");
   var links = {
     tel: "tel:" + (C.phoneTel || ""),
-    wa: waLink,
     mail: "mailto:" + (C.email || ""),
     affiliate: C.affiliateLink || "#",
     facebook: (C.social || {}).facebook,
@@ -107,7 +104,7 @@
           if (j.success) { window.location.href = "thank-you.html"; }
           else { if (msg) { msg.className = "form-msg err"; msg.textContent = "Could not send: " + (j.message || "please call us instead."); } }
         })
-        .catch(function () { if (msg) { msg.className = "form-msg err"; msg.textContent = "Network error. Please call or WhatsApp us."; } })
+        .catch(function () { if (msg) { msg.className = "form-msg err"; msg.textContent = "Network error. Please call or email us."; } })
         .finally(function () { if (btn) { btn.disabled = false; btn.textContent = btn.dataset.t; } });
     });
   });
@@ -119,4 +116,16 @@
       if (ret) ret.style.display = (r.value === "One way" && r.checked) ? "none" : "";
     });
   });
+
+  // Cookie consent
+  var cb = document.getElementById("cookie-banner");
+  function getC(){ try { return localStorage.getItem("cookie_consent"); } catch(e){ return null; } }
+  function setC(v){ try { localStorage.setItem("cookie_consent", v); } catch(e){}
+    window.cookieConsent = v; document.dispatchEvent(new CustomEvent("cookieconsent", {detail: v}));
+    if (cb) cb.hidden = true; }
+  window.cookieConsent = getC();
+  if (cb && !getC()) cb.hidden = false;
+  var acc = document.getElementById("cookie-accept"), rej = document.getElementById("cookie-reject");
+  if (acc) acc.addEventListener("click", function(){ setC("accepted"); });
+  if (rej) rej.addEventListener("click", function(){ setC("rejected"); });
 })();

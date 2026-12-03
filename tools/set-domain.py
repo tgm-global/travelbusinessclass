@@ -4,7 +4,7 @@
 
 Usage:  python3 tools/set-domain.py https://www.yourdomain.com "Your Company Name"
 
-Everything else (phone, WhatsApp, email, address, logo, social, affiliate link,
+Everything else (phone, email, address, logo, social, affiliate link,
 form key) is controlled live from config.js - no script needed.
 """
 import sys, os, glob
@@ -12,7 +12,7 @@ if len(sys.argv) < 2:
     sys.exit(__doc__)
 new_domain = sys.argv[1].rstrip("/")
 new_brand = sys.argv[2] if len(sys.argv) > 2 else None
-OLD_DOMAIN, OLD_BRAND = "https://www.example.com", "SkyClass Travels"
+OLD_DOMAIN, OLD_BRAND = "https://www.example.com", "Business Class Travel"
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 files = glob.glob(os.path.join(root, "*.html")) + [os.path.join(root, f) for f in ("sitemap.xml", "robots.txt", "llms.txt")]
 for f in files:
