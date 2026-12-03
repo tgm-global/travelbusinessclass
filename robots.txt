@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+Disallow: /404.html
+Disallow: /tools/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml

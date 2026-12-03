@@ -1,0 +1,54 @@
+# SkyClass Travels
+
+> SkyClass Travels is a travel advisory service that helps passengers book discounted business class, first class and premium economy flights with personal advisors and 24/7 phone and WhatsApp support.
+
+Fares shown on the site are examples only and are not guaranteed until ticketed.
+
+## Main Pages
+- [Home](https://www.example.com/): Book discounted business class, first class and premium economy flights with SkyClass Travels. Personal advisors, flexible dates and 24/7 support. Get a free quote today.
+- [About Us](https://www.example.com/about-us.html): Learn about SkyClass Travels, a team of travel advisors helping passengers fly business class, first class and premium economy at smarter prices with 24/7 support.
+- [Contact Us](https://www.example.com/contact-us.html): Contact SkyClass Travels by phone, WhatsApp or email for a free business class quote. Our advisors are available 24/7 to plan your trip.
+- [How It Works](https://www.example.com/how-it-works.html): See how booking works: get in touch, share your plans, receive a quote by email and confirm your business class ticket. Simple, fast and supported 24/7.
+- [FAQ](https://www.example.com/faq.html): Answers to common questions about business class prices, airlines, cabins, changes, cancellations and booking with a personal travel advisor.
+- [Blog](https://www.example.com/blog.html): Read expert guides on booking business class, comparing cabins, finding deals and planning premium travel. Tips from the SkyClass Travels team.
+- [Sitemap](https://www.example.com/sitemap.html): Browse every page on the SkyClass Travels website: flights, destinations, airlines, blog and legal pages.
+
+## Flights
+- [Business Class Flights](https://www.example.com/business-class-flights.html): Book discounted business class flights to Europe, Asia, Africa and beyond. Lie-flat seats, lounge access and personal advisors. Get a free quote today.
+- [First Class Flights](https://www.example.com/first-class-flights.html): Experience first class air travel with private suites, fine dining and personal service. Compare first class fares and request a free quote.
+- [Premium Economy Flights](https://www.example.com/premium-economy-flights.html): Find premium economy flights with extra legroom, wider seats and upgraded meals. Compare fares and get a free quote from a travel advisor.
+- [Best Business Class Deals](https://www.example.com/best-deals.html): Browse the best business class deals to Europe, Asia, the Middle East, Africa, Oceania and the Indian Subcontinent. Fares from $1,174. Free quotes.
+
+## Destinations
+- [Business Class to Europe](https://www.example.com/deals-europe.html): Compare business class flights to Europe from $1,174. Lie-flat seats, flexible dates and 24/7 support from SkyClass Travels. Get a free quote.
+- [Business Class to Asia](https://www.example.com/deals-asia.html): Compare business class flights to Asia from $1,899. Lie-flat seats, flexible dates and 24/7 support from SkyClass Travels. Get a free quote.
+- [Business Class to Middle East](https://www.example.com/deals-middle-east.html): Compare business class flights to Middle East from $2,150. Lie-flat seats, flexible dates and 24/7 support from SkyClass Travels. Get a free quote.
+- [Business Class to Africa](https://www.example.com/deals-africa.html): Compare business class flights to Africa from $2,320. Lie-flat seats, flexible dates and 24/7 support from SkyClass Travels. Get a free quote.
+- [Business Class to Oceania](https://www.example.com/deals-oceania.html): Compare business class flights to Oceania from $3,100. Lie-flat seats, flexible dates and 24/7 support from SkyClass Travels. Get a free quote.
+- [Business Class to Indian Subcontinent](https://www.example.com/deals-indian-subcontinent.html): Compare business class flights to Indian Subcontinent from $2,480. Lie-flat seats, flexible dates and 24/7 support from SkyClass Travels. Get a free quote.
+
+## Airlines
+- [Airlines](https://www.example.com/airlines.html): Compare the best business class airlines including Emirates, Qatar Airways, Singapore Airlines, British Airways, Cathay Pacific and Turkish Airlines.
+- [Emirates Business Class](https://www.example.com/airline-emirates.html): Book Emirates business class flights at competitive fares. A global network through Dubai. Compare options and get a free quote from SkyClass Travels.
+- [Qatar Airways Business Class](https://www.example.com/airline-qatar-airways.html): Book Qatar Airways business class flights at competitive fares. Qsuite and the Doha hub. Compare options and get a free quote from SkyClass Travels.
+- [Singapore Airlines Business Class](https://www.example.com/airline-singapore-airlines.html): Book Singapore Airlines business class flights at competitive fares. Award-winning service from Changi. Compare options and get a free quote from SkyClass Travels.
+- [British Airways Business Class](https://www.example.com/airline-british-airways.html): Book British Airways business class flights at competitive fares. Club World from London Heathrow. Compare options and get a free quote from SkyClass Travels.
+- [Cathay Pacific Business Class](https://www.example.com/airline-cathay-pacific.html): Book Cathay Pacific business class flights at competitive fares. Hong Kong gateway to Asia. Compare options and get a free quote from SkyClass Travels.
+- [Turkish Airlines Business Class](https://www.example.com/airline-turkish-airlines.html): Book Turkish Airlines business class flights at competitive fares. More countries through Istanbul. Compare options and get a free quote from SkyClass Travels.
+
+## Blog
+- [How to Book Cheap Business Class Flights](https://www.example.com/blog-how-to-book-cheap-business-class.html): Learn how to book cheap business class flights with flexible dates, mixed cabins, off-peak travel and expert advisors. Practical tips that really work.
+- [Business Class vs First Class](https://www.example.com/blog-business-class-vs-first-class.html): Business class vs first class explained: seats, dining, lounges, privacy and price. Find out which premium cabin gives you the best value for your trip.
+- [Best Time to Book Business Class Flights in 2027](https://www.example.com/blog-best-time-to-book-business-class.html): When is the best time to book business class flights? Learn about booking windows, seasonal pricing and the cheapest days to fly for 2027 trips.
+- [Is Premium Economy Worth It? A Practical Guide](https://www.example.com/blog-premium-economy-worth-it.html): Is premium economy worth the extra money? Compare seat space, meals, baggage and price against economy and business class before you book your next flight.
+
+## Legal
+- [Privacy Policy](https://www.example.com/privacy-policy.html): How SkyClass Travels collects, uses and protects your personal information when you use our website and services.
+- [Terms and Conditions](https://www.example.com/terms-and-conditions.html): Terms and conditions for using the SkyClass Travels website and booking travel services through our advisors.
+- [Disclaimer](https://www.example.com/disclaimer.html): Important information about fares, savings, availability and third-party links shown on the SkyClass Travels website.
+- [Cookie Policy](https://www.example.com/cookie-policy.html): Learn how SkyClass Travels uses cookies and similar technologies, and how you can control them in your browser.
+- [Refund and Cancellation Policy](https://www.example.com/refund-policy.html): Understand how changes, cancellations and refunds work for tickets booked through SkyClass Travels.
+
+## Optional
+- [sitemap.xml](https://www.example.com/sitemap.xml)
+- [robots.txt](https://www.example.com/robots.txt)
